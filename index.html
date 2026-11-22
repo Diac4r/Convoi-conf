@@ -3,59 +3,115 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Convoi – Confidentialité</title>
-<style>
-  :root { --bg:#fff; --text:#1c1c1e; --muted:#555; --accent:#0A84FF; }
-  @media (prefers-color-scheme: dark) { :root { --bg:#111; --text:#f2f2f7; --muted:#b0b0b8; } }
-  body { margin:0; background:var(--bg); color:var(--text); font:16px/1.55 -apple-system, system-ui, sans-serif; }
-  main { max-width:720px; margin:0 auto; padding:32px 16px 48px; }
-  h1 { font-size:28px; margin:0 0 4px; }
-  h2 { font-size:19px; margin:28px 0 8px; }
-  p { margin:0 0 10px; color:var(--muted); }
-  a { color:var(--accent); }
-  .small { font-size:13px; }
-</style>
+<title>Confidentialité · Convoi</title>
+<meta name="description" content="Ce que l'app Convoi garde, où et combien de temps.">
+<link rel="icon" href="icone.png">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
 <main>
-<h1>Convoi – Politique de confidentialité</h1>
-<p class="small">Mise à jour le 13 novembre 2026.</p>
+  <header><img src="icone.png" alt=""><span class="brand">Convoi</span></header>
+  <a class="lang" href="#english">English below</a>
 
-<h2>Ta position</h2>
-<p>Dans un convoi, ta position est envoyée en direct aux membres du convoi. Le serveur ne l’enregistre pas.</p>
-<p>Le tracé d’une sortie est gardé sur les téléphones des membres du convoi, le tien compris. Supprimer ton compte ne l’efface pas de leur téléphone.</p>
-<p>Sur les images partagées, les 500 premiers et derniers mètres de chaque tracé sont retirés. Cela cache l’adresse exacte, mais pas forcément le quartier.</p>
+  <!-- Même texte que la page Confidentialité de l'app (src/app/confidentialite.tsx) : les changer ensemble. -->
+  <h1>Politique de confidentialité</h1>
+  <p>Ce que l'app Convoi garde, où et combien de temps, en clair. Mise à jour le 22 novembre 2026.</p>
 
-<h2>Ce qui est gardé en ligne</h2>
-<p>Ton compte : pseudo, photo, plaque, voitures, code ami, amis, badges et compteurs, dernière ouverture de l’app. Gardé jusqu’à ce que tu le supprimes.</p>
-<p>Tes convois : tu en es retiré après 2 mois sans ouvrir l’app.</p>
-<p>Les messages de la discussion : 2 mois. Les photos de sortie : 1 an.</p>
-<p>Tes spots, et les circuits et routes partagés avec tes amis : jusqu’à ce que tu les retires.</p>
-<p>Les signalements sur la carte : un jour après leur expiration. Les kilomètres par jour : 90 jours.</p>
-<p>Les rapports de plantage : 3 mois. Tes retours (idée, bug) : 3 mois une fois traités.</p>
+  <h2>Ta position</h2>
+  <ul>
+    <li>Dans un convoi, ta position est envoyée en direct aux membres du convoi. Le serveur ne l'enregistre pas.</li>
+    <li>Le tracé d'une sortie est gardé sur les téléphones des membres du convoi, le tien compris. Supprimer ton compte ne l'efface pas de leur téléphone.</li>
+    <li>Sur les images partagées, les 500 premiers et derniers mètres de chaque tracé sont retirés. Cela cache l'adresse exacte, mais pas forcément le quartier.</li>
+  </ul>
 
-<h2>Ce que voient les autres</h2>
-<p>Tes amis et les membres de tes convois voient ton profil, tes voitures, tes badges et ton club, dont la page montre ses membres et leurs kilomètres du mois. Ce que tu publies dans un club (messages, photos, sorties) est vu par ses membres. La vitrine d’un club public (nom, description, membres) est visible de tous. Les membres de ton convoi voient aussi ta position et tes messages. Tout le monde voit tes spots, avec ton pseudo.</p>
-<p>Les admins de l’app peuvent consulter les comptes, les convois et les discussions pour la modération et les plantages.</p>
+  <h2>Ce qui est gardé en ligne</h2>
+  <ul>
+    <li>Ton compte : pseudo, photo, plaque, voitures, code ami, amis, badges et compteurs, dernière ouverture de l'app. Gardé jusqu'à ce que tu le supprimes.</li>
+    <li>Si tu associes ton compte à Apple ou Google : l'identifiant qu'ils donnent, pour te reconnaître sur un nouveau téléphone. Convoi ne demande ni ton nom ni ton e-mail (Google peut tout de même transmettre ton e-mail, gardé avec ce lien).</li>
+    <li>Si tu acceptes les notifications : l'adresse de notification de ton téléphone et sa langue, pour t'envoyer les notifications. Les notifications elles-mêmes sont effacées au bout de 7 jours.</li>
+    <li>Tes convois : tu en es retiré après 2 mois sans ouvrir l'app.</li>
+    <li>Les messages de la discussion : 2 mois. Les photos de sortie : 6 mois.</li>
+    <li>Tes spots, et les circuits et routes partagés avec tes amis : jusqu'à ce que tu les retires.</li>
+    <li>Les signalements sur la carte : un jour après leur expiration. Les kilomètres par jour : 90 jours.</li>
+    <li>Les rapports de plantage : 3 mois. Tes retours (idée, bug) : 3 mois une fois traités.</li>
+  </ul>
 
-<h2>Sur ton téléphone seulement</h2>
-<p>Mes routes, tes sorties, tes favoris et tes réglages.</p>
+  <h2>Ce que voient les autres</h2>
+  <ul>
+    <li>Tes amis et les membres de tes convois voient ton profil, tes voitures, tes badges et ton club, dont la page montre ses membres et leurs kilomètres du mois. Ce que tu publies dans un club (messages, photos, sorties) est vu par ses membres. La vitrine d'un club public (nom, description, membres) est visible de tous. Les membres de ton convoi voient aussi ta position et tes messages. Tout le monde voit tes spots, avec ton pseudo.</li>
+    <li>Les admins de l'app peuvent consulter les comptes, les convois et les discussions pour la modération et les plantages.</li>
+  </ul>
 
-<h2>Le micro et les photos</h2>
-<p>Le micro ne sert qu’au talkie-walkie, quand tu maintiens le bouton pour parler. Les photos ne sont envoyées que quand tu choisis d’en partager une.</p>
+  <h2>Sur ton téléphone seulement</h2>
+  <ul><li>Mes routes, tes sorties, tes favoris et tes réglages.</li></ul>
 
-<h2>Les services utilisés</h2>
-<p>Serveur et photos : Supabase. Mises à jour de l’app : Expo.</p>
-<p>Cartes : Apple Plans sur iPhone, Google Maps sur Android. Itinéraires, recherche d’adresses, limitations et prix du carburant : Mapbox, Valhalla, Photon, Nominatim, Overpass et les données publiques françaises. Ces services reçoivent les lieux ou les trajets demandés.</p>
-<p>L’app n’a pas de publicité et ne revend pas tes données. Les données sont transmises de façon chiffrée.</p>
+  <h2>Le micro et les photos</h2>
+  <ul><li>Le micro ne sert qu'au talkie-walkie, quand tu maintiens le bouton pour parler : le message est relayé en direct aux membres du convoi, sans être gardé. Les photos ne sont envoyées que quand tu choisis d'en partager une.</li></ul>
 
-<h2>Tes droits</h2>
-<p>« Supprimer mon compte », dans les Réglages de l’app, efface ton compte. Tes spots restent sur la carte, sans ton nom ni leur photo. Les données supprimées peuvent rester dans les sauvegardes du serveur jusqu’à leur remplacement.</p>
-<p>Pour obtenir ou corriger tes données, ou demander la suppression de ton compte sans l’app, écris à l’adresse ci-dessous. Tu peux aussi saisir la CNIL.</p>
+  <h2>Les services utilisés</h2>
+  <ul>
+    <li>Serveur et photos : Supabase. Mises à jour de l'app et envoi des notifications : Expo.</li>
+    <li>Cartes : Apple Plans sur iPhone, Google Maps sur Android. Itinéraires, recherche d'adresses, limitations, prix du carburant et météo : Mapbox, Valhalla, Photon, Nominatim, Overpass, Open-Meteo et les données publiques françaises. Ces services reçoivent les lieux ou les trajets demandés.</li>
+    <li>L'app n'a pas de publicité et ne revend pas tes données. Les données sont transmises de façon chiffrée.</li>
+  </ul>
 
-<h2>Contact</h2>
-<p><a href="mailto:convoipp@gmail.com">convoipp@gmail.com</a></p>
-<p class="small">Données cartographiques (radars, aires) © les contributeurs d’OpenStreetMap, licence ODbL.</p>
+  <h2>Tes droits</h2>
+  <ul>
+    <li>« Supprimer mon compte », dans les Réglages, efface ton compte (voir <a href="suppression.html">Supprimer mon compte</a>). Tes spots restent sur la carte, sans ton nom ni leur photo. Les données supprimées peuvent rester dans les sauvegardes du serveur jusqu'à leur remplacement.</li>
+    <li>Pour obtenir ou corriger tes données, écris à <a href="mailto:convoipp@gmail.com">convoipp@gmail.com</a>. Tu peux aussi saisir la CNIL.</li>
+  </ul>
+
+  <h1 id="english">Privacy policy</h1>
+  <p>What the Convoi app keeps, where and for how long, in plain words. Updated on 22 November 2026.</p>
+
+  <h2>Your location</h2>
+  <ul>
+    <li>In a convoy, your location is sent live to the convoy's members. The server doesn't record it.</li>
+    <li>A drive's trace is kept on the phones of the convoy's members, yours included. Deleting your account doesn't remove it from their phones.</li>
+    <li>On shared images, the first and last 500 metres of each trace are removed. This hides the exact address, but not necessarily the neighbourhood.</li>
+  </ul>
+
+  <h2>What is kept online</h2>
+  <ul>
+    <li>Your account: username, photo, plate, cars, friend code, friends, badges and counters, last time you opened the app. Kept until you delete it.</li>
+    <li>If you link your account to Apple or Google: the identifier they provide, to recognise you on a new phone. Convoi doesn't ask for your name or email (Google may still pass on your email, kept with this link).</li>
+    <li>If you allow notifications: your phone's notification address and its language, to send you notifications. The notifications themselves are deleted after 7 days.</li>
+    <li>Your convoys: you're removed after 2 months without opening the app.</li>
+    <li>Chat messages: 2 months. Drive photos: 6 months.</li>
+    <li>Your spots, and the circuits and roads shared with your friends: until you remove them.</li>
+    <li>Map reports: one day after they expire. Daily kilometres: 90 days.</li>
+    <li>Crash reports: 3 months. Your feedback (idea, bug): 3 months once handled.</li>
+  </ul>
+
+  <h2>What others see</h2>
+  <ul>
+    <li>Your friends and the members of your convoys see your profile, cars, badges and club, whose page shows its members and their monthly kilometres. What you post in a club (messages, photos, drives) is seen by its members. A public club's showcase (name, description, members) is visible to everyone. Your convoy's members also see your location and messages. Everyone sees your spots, with your username.</li>
+    <li>The app's admins can view accounts, convoys and chats for moderation and crash reports.</li>
+  </ul>
+
+  <h2>Only on your phone</h2>
+  <ul><li>My roads, your drives, your favourites and your settings.</li></ul>
+
+  <h2>Microphone and photos</h2>
+  <ul><li>The microphone is only used for the walkie-talkie, while you hold the button to talk: the message is relayed live to the convoy's members, without being kept. Photos are only sent when you choose to share one.</li></ul>
+
+  <h2>Services used</h2>
+  <ul>
+    <li>Server and photos: Supabase. App updates and notification delivery: Expo.</li>
+    <li>Maps: Apple Maps on iPhone, Google Maps on Android. Routes, address search, speed limits, fuel prices and weather: Mapbox, Valhalla, Photon, Nominatim, Overpass, Open-Meteo and French public data. These services receive the places or routes requested.</li>
+    <li>The app has no ads and doesn't sell your data. Data is sent encrypted.</li>
+  </ul>
+
+  <h2>Your rights</h2>
+  <ul>
+    <li>“Delete my account”, in Settings, erases your account (see <a href="suppression.html#english">Delete my account</a>). Your spots stay on the map, without your name or their photo. Deleted data may remain in server backups until they are replaced.</li>
+    <li>To get or correct your data, write to <a href="mailto:convoipp@gmail.com">convoipp@gmail.com</a>. You can also complain to the CNIL (the French data protection authority).</li>
+  </ul>
+
+  <footer>
+    <a href="suppression.html">Supprimer mon compte · Delete my account</a> · <a href="mailto:convoipp@gmail.com">convoipp@gmail.com</a><br>
+    Données cartographiques (radars, aires) © les contributeurs d'OpenStreetMap, licence ODbL. · Map data (speed cameras, rest areas) © OpenStreetMap contributors, ODbL licence.
+  </footer>
 </main>
 </body>
 </html>
