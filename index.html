@@ -16,12 +16,12 @@
 
   <!-- Même texte que la page Confidentialité de l'app (src/app/confidentialite.tsx) : les changer ensemble. -->
   <h1>Politique de confidentialité</h1>
-  <p>Ce que l'app Convoi garde, où et combien de temps, en clair. Mise à jour le 2 décembre 2026.</p>
+  <p>Ce que l'app Convoi garde, où et combien de temps, en clair. Mise à jour le 20 décembre 2026.</p>
 
   <h2>Ta position</h2>
   <ul>
     <li>Dans un convoi, ta position est envoyée en direct aux membres du convoi. Le serveur ne l'enregistre pas.</li>
-    <li>Sur Android, ta position peut aussi être envoyée quand Convoi est cachée ou l'écran verrouillé, tant que la notification « Convoi actif » est affichée. Le mode fantôme la cache, quitter le convoi ou fermer l'app l'arrête.</li>
+    <li>Pendant un convoi, ta position peut aussi être envoyée quand Convoi est cachée ou l'écran verrouillé : sur Android tant que la notification « Convoi actif » est affichée, sur iPhone tant que l'indicateur de position est affiché en haut de l'écran. Le mode fantôme la cache ; quitter le convoi, fermer l'app ou 20 minutes sans rouler l'arrêtent.</li>
     <li>Le tracé d'une sortie est gardé sur les téléphones des membres du convoi, le tien compris. Supprimer ton compte ne l'efface pas de leur téléphone.</li>
     <li>Sur les images partagées, les 500 premiers et derniers mètres de chaque tracé sont retirés. Cela cache l'adresse exacte, mais pas forcément le quartier.</li>
   </ul>
@@ -54,7 +54,7 @@
   <h2>Les services utilisés</h2>
   <ul>
     <li>Serveur et photos : Supabase. Mises à jour de l'app et envoi des notifications : Expo.</li>
-    <li>Cartes : Apple Plans sur iPhone, Google Maps sur Android. Itinéraires, recherche d'adresses, limitations, prix du carburant et météo : Mapbox, Valhalla, Photon, Nominatim, Overpass, Open-Meteo et les données publiques françaises. Ces services reçoivent les lieux ou les trajets demandés.</li>
+    <li>Cartes : Apple Plans sur iPhone, Google Maps sur Android. Itinéraires, recherche d'adresses, limitations, prix du carburant et météo : Mapbox, Valhalla, TomTom, Photon, Nominatim, Overpass, Open-Meteo et les données publiques françaises. Ces services reçoivent les lieux ou les trajets demandés ; pour la limitation de vitesse, TomTom (en France) et Valhalla reçoivent tes dernières positions sur quelques centaines de mètres, sans ton nom ni ton compte.</li>
     <li>L'app n'a pas de publicité et ne revend pas tes données. Les données sont transmises de façon chiffrée.</li>
   </ul>
 
@@ -65,12 +65,12 @@
   </ul>
 
   <h1 id="english">Privacy policy</h1>
-  <p>What the Convoi app keeps, where and for how long, in plain words. Updated on 2 December 2026.</p>
+  <p>What the Convoi app keeps, where and for how long, in plain words. Updated on 20 December 2026.</p>
 
   <h2>Your location</h2>
   <ul>
     <li>In a convoy, your location is sent live to the convoy's members. The server doesn't record it.</li>
-    <li>On Android, your location can also be sent while Convoi is hidden or the screen is locked, as long as the “Convoy active” notification is showing. Ghost mode hides it; leaving the convoy or closing the app stops it.</li>
+    <li>During a convoy, your location can also be sent while Convoi is hidden or the screen is locked: on Android as long as the “Convoy active” notification is showing, on iPhone as long as the location indicator is showing at the top of the screen. Ghost mode hides it; leaving the convoy, closing the app or 20 minutes without driving stops it.</li>
     <li>A drive's trace is kept on the phones of the convoy's members, yours included. Deleting your account doesn't remove it from their phones.</li>
     <li>On shared images, the first and last 500 metres of each trace are removed. This hides the exact address, but not necessarily the neighbourhood.</li>
   </ul>
@@ -103,7 +103,7 @@
   <h2>Services used</h2>
   <ul>
     <li>Server and photos: Supabase. App updates and notification delivery: Expo.</li>
-    <li>Maps: Apple Maps on iPhone, Google Maps on Android. Routes, address search, speed limits, fuel prices and weather: Mapbox, Valhalla, Photon, Nominatim, Overpass, Open-Meteo and French public data. These services receive the places or routes requested.</li>
+    <li>Maps: Apple Maps on iPhone, Google Maps on Android. Routes, address search, speed limits, fuel prices and weather: Mapbox, Valhalla, TomTom, Photon, Nominatim, Overpass, Open-Meteo and French public data. These services receive the places or routes requested; for the speed limit, TomTom (in France) and Valhalla receive your last positions over a few hundred metres, without your name or account.</li>
     <li>The app has no ads and doesn't sell your data. Data is sent encrypted.</li>
   </ul>
 
